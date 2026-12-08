@@ -1,5 +1,5 @@
 function winfetch {
-    param([string]$Img = "c:\icons\10.png")
+    param([string]$Img = "Path")
 
     $specs = & (Get-Command winfetch -CommandType Application,ExternalScript | Select-Object -First 1) -noimage
 
